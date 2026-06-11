@@ -1,5 +1,6 @@
 {
   "name": "LAM Catering Services",
   "description": "A premium Nigerian catering service website featuring a bespoke event builder, artisan recipes, and a sophisticated pink and muted rose aesthetic with traditional Nigerian warmth.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
